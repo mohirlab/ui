@@ -20,7 +20,7 @@
     "check:consumers": "node scripts/consumer-test.mjs"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.0",
+    "@changesets/cli": "^3.1.0",
     "@vanilla-extract/rollup-plugin": "^1.5.4",
     "esbuild": "^0.28.0",
     "oxfmt": "^0.80.0",
